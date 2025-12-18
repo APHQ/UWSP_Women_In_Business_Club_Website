@@ -1,0 +1,133 @@
+/* =====================================================
+   Events & Guest Speakers – Women in Business Club
+===================================================== */
+
+/* ---------- Section Card (Same width as header/logo) ---------- */
+.section-card {
+  max-width: 80rem;
+  margin: 3rem auto;
+  padding: 3rem;
+  border-radius: 0.75rem;
+  background: linear-gradient(to bottom right, #ede9fe, #faf5ff, #f3f4f6);
+}
+
+/* Section Titles */
+.section-card h2 {
+  color: #1f2937;
+  margin-bottom: 2rem;
+  text-align: left; /* left-align headers */
+  font-size: 2rem;
+}
+
+/* ---------- Events Container ---------- */
+.events-container {
+  overflow: hidden; /* contain floats */
+  margin-bottom: 3rem;
+}
+
+/* Text column */
+.events-list {
+  float: left;
+  width: 60%;
+}
+
+/* Individual Event */
+.event {
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.event:last-child {
+  border-bottom: 0;
+}
+
+/* Event Date */
+.event-date {
+  float: left;
+  width: 80px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-right: 10px;
+}
+
+/* Event Title & Description */
+.event-title {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.event-desc {
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ---------- Event Image (Right) ---------- */
+.events-image {
+  float: right;
+  width: 35%;
+  margin-left: 20px;
+}
+
+.events-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0.5rem;
+}
+
+/* ---------- Guest Speakers Container ---------- */
+.speakers-container {
+  overflow: hidden;
+  margin-bottom: 3rem;
+}
+
+/* Text column */
+.speakers-list {
+  float: left;
+  width: 60%;
+}
+
+/* Individual Speaker */
+.speaker {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 0.5rem;
+}
+
+.speaker:last-child {
+  border-bottom: 0;
+}
+
+.speaker-name {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.speaker-title {
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* Speaker Image (Right) */
+.speakers-image {
+  float: right;
+  width: 25%;        /* smaller width to reduce overall size */
+  margin-left: 20px;
+}
+
+.speakers-image img {
+  width: 100%;       /* fill container width */
+  height: auto;      /* maintain aspect ratio */
+  display: block;
+  border-radius: 0.5rem;
+}
+
+
+/* ---------- Clear Floats ---------- */
+.events-container::after, .speakers-container::after {
+  content: "";
+  display: table;
+  clear: both;
+}

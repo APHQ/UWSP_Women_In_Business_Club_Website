@@ -1,0 +1,119 @@
+/* ---------- Contact Page – Women in Business Club ---------- */
+
+/* ---------- Section Cards ---------- */
+.section-card {
+  max-width: 80rem;
+  margin: 3rem auto;
+  padding: 3rem;
+  border-radius: 0.75rem;
+  background: linear-gradient(
+    to bottom right,
+    #ede9fe,  /* replaced oklch(94.6% .033 307.174) */
+    #f5f3ff,  /* replaced oklch(97.7% .014 308.299) */
+    #f3f4f6   /* replaced oklch(96.7% .003 264.542) */
+  );
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.section-card h1,
+.section-card h2 {
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.section-card p,
+.section-card li {
+  color: #374151;
+  line-height: 1.75;
+}
+
+.section-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.section-card ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Links in Sections ---------- */
+.section-card a {
+  color: #4f46e5;
+  text-decoration: underline;
+}
+
+.section-card a:hover {
+  color: #4338ca;
+}
+
+/* ---------- Contact Form ---------- */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 2rem auto 0 auto;
+  max-width: 30rem;
+  padding: 2rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+  font-family: inherit;
+  color: #030213;
+}
+
+.contact-form label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: #1f2937;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #030213;
+  background-color: #ffffff;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #4f46e5; /* replaced oklch(70.8% 0 0) */
+  box-shadow: 0 0 0 3px rgba(48, 46, 255, 0.2);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* ---------- Submit Button ---------- */
+.contact-form button {
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: #1f2937;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.contact-form button:hover {
+  background-color: #374151;
+}
+
+/* ---------- Space between paragraph and form ---------- */
+.contact-form-intro {
+  margin-top: 1.5rem;
+}

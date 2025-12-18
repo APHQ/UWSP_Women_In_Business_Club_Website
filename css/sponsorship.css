@@ -1,0 +1,86 @@
+/* =====================================================
+   Sponsorship Page – Women in Business Club
+   ===================================================== */
+
+/* ---------- Section Card ---------- */
+.section-card {
+  max-width: 80rem;
+  margin: 3rem auto;
+  padding: 3rem;
+  border-radius: 0.75rem;
+  background: linear-gradient(
+    to bottom right,
+    #ede9fe,
+    #faf5ff,
+    #f3f4f6
+  );
+}
+
+.section-card h1,
+.section-card h2,
+.section-card h3 {
+  color: #1f2937;
+}
+
+.section-card h1 {
+  margin-bottom: 2rem;
+}
+
+.subtitle {
+  margin-bottom: 2rem;
+  color: #374151;
+}
+
+/* ---------- Sponsorship Content ---------- */
+.sponsorship-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sponsorship-content h2 {
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.sponsorship-content p {
+  color: #374151;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.sponsorship-content a {
+  color: #004b87;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.sponsorship-content a:hover {
+  text-decoration: none;
+}
+
+/* ---------- Contact Button ---------- */
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start; /* keeps it left-aligned */
+
+  padding: 0.45rem 1.1rem; /* slightly smaller */
+  border-radius: 0.375rem;
+
+  background-color: #181818;
+  color: #fff;
+
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25;
+
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.contact-button:hover {
+  background-color: #374151;
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact – Women in Business</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="../css/main.css">
+
+  <!-- Contact page-specific CSS -->
+  <link rel="stylesheet" href="../css/contact.css">
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="header-content">
+      <div class="logo-area">
+        <img src="../about_page_photos/WIB_Club_Logo.svg" alt="Women in Business Club Logo">
+        <span class="site-title">Women in Business – UW–Stevens Point</span>
+      </div>
+      <nav class="nav">
+        <a href="about.html">About</a>
+        <a href="board.html">Board</a>
+        <a href="events.html">Events</a>
+        <a href="sponsorship.html">Sponsorship</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page-content space-y-12">
+
+    <!-- Contact Information -->
+    <section class="section-card">
+      <h1>Contact Us</h1>
+      <p>For more information about Women in Business at UW–Stevens Point, you can reach us here:</p>
+      <ul class="space-y-2">
+        <li><strong>Email:</strong> <a href="mailto:Women.in.Business@uwsp.edu" class="text-primary underline">Women.in.Business@uwsp.edu</a></li>
+        <li><strong>Address:</strong> CASE BOX 24, 1015 Reserve St, Stevens Point, WI 54481-3866</li>
+      </ul>
+    </section>
+
+    <!-- Get in Touch / Join -->
+    <section class="section-card">
+      <h2>Get in Touch</h2>
+      <p class="intro-text">
+        Interested in joining or learning more? Fill out the form below and one of our officers will contact you.
+        <br><br>
+        If you are a UW–Stevens Point student, you can also visit our 
+        <a href="https://spin.uwsp.edu/womenbus/home/" target="_blank" class="text-primary underline">SPIN page</a> and click "Join" to be added to our email list. You'll receive notifications for every upcoming meeting and stay up to date on all Women in Business Club events.
+      </p>
+
+      <!-- Contact Form -->
+      <form class="contact-form" style="max-width: 30rem; margin: 2rem auto; padding: 2rem; border: 1px solid #d1d5db; border-radius: 0.75rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); background-color: #ffffff;">
+        <div class="space-y-2">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="name" required placeholder="Your full name">
+        </div>
+        <div class="space-y-2">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" required placeholder="yourname@example.com">
+        </div>
+        <div class="space-y-2">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Your message"></textarea>
+        </div>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <span>CASE BOX 24 1015 RESERVE ST STEVENS POINT, WI 54481-3866</span>
+      <span>Women.in.Business@uwsp.edu</span>
+    </div>
+  </footer>
+
+  <!-- Contact Form JavaScript -->
+  <script src="../js/contact_form.js"></script>
+</body>
+</html>
